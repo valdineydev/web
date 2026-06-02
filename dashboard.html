@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painel do Usuário</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>Sistema Web</h1>
+
+    <nav>
+      <a href="#">Início</a>
+      <a href="#">Perfil</a>
+      <a href="#">Cursos</a>
+      <a href="#" id="btnSair" class="sair">Sair</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <div>
+        <h2 id="mensagemBoasVindas">Bem-vindo!</h2>
+        <p>Você está acessando sua área de usuário logado.</p>
+      </div>
+
+      <img src="https://via.placeholder.com/120" alt="Foto do usuário">
+    </section>
+
+    <section class="info">
+      <h2>Informações do Usuário</h2>
+
+      <div class="dados">
+        <p><strong>Nome:</strong> <span id="nomeUsuario">Usuário</span></p>
+        <p><strong>Email:</strong> <span id="emailUsuario">email@email.com</span></p>
+        <p><strong>Curso:</strong> Desenvolvimento Web</p>
+        <p><strong>Status:</strong> Ativo</p>
+      </div>
+    </section>
+
+    <section class="cards">
+      <div class="card">
+        <h3>Atividades</h3>
+        <p>5 pendentes</p>
+      </div>
+
+      <div class="card">
+        <h3>Notas</h3>
+        <p>Média 8.5</p>
+      </div>
+
+      <div class="card">
+        <h3>Frequência</h3>
+        <p>92%</p>
+      </div>
+
+      <div class="card">
+        <h3>Mensagens</h3>
+        <p>3 novas</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 - Sistema Web Educacional</p>
+  </footer>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,231 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+  
+  body {
+    background: #f1f5f9;
+    color: #1e293b;
+  }
+  
+  .login-page {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #2563eb, #0f172a);
+  }
+  
+  .login-box {
+    width: 350px;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px #0004;
+  }
+  
+  .login-box h1 {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+  }
+  
+  input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+  }
+  
+  button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
+  header {
+    background: #0f172a;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+  }
+  
+  .sair {
+    background: #ef4444;
+    padding: 8px 14px;
+    border-radius: 8px;
+  }
+  
+  main {
+    width: 85%;
+    margin: 30px auto;
+  }
+  
+  section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px #0001;
+  }
+  
+  .welcome {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .welcome img {
+    border-radius: 50%;
+  }
+  
+  .dados {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-top: 15px;
+  }
+  
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    background: none;
+    box-shadow: none;
+    padding: 0;
+  }
+  
+  .card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px #0001;
+  }
+  
+  .card h3 {
+    color: #2563eb;
+    margin-bottom: 10px;
+  }
+  
+  table {
+    width: 100%;
+    margin-top: 15px;
+    border-collapse: collapse;
+  }
+  
+  th, td {
+    padding: 12px;
+    border-bottom: 1px solid #cbd5e1;
+    text-align: left;
+  }
+  
+  th {
+    background: #2563eb;
+    color: white;
+  }
+  
+  footer {
+    text-align: center;
+    padding: 20px;
+    background: #0f172a;
+    color: white;
+  }
+  /* Tela inteira */
+body{
+  margin: 0;
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-family: Arial, Helvetica, sans-serif;
+
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+}
+
+/* Caixa principal */
+.cadastro-box{
+  background: white;
+
+  width: 320px;
+  padding: 35px;
+
+  border-radius: 15px;
+
+  text-align: center;
+
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+/* Título */
+h1{
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Inputs */
+input{
+  width: 100%;
+  padding: 12px;
+
+  margin-bottom: 15px;
+
+  border: 1px solid #ccc;
+  border-radius: 8px;
+
+  box-sizing: border-box;
+
+  outline: none;
+}
+
+/* Efeito ao clicar */
+input:focus{
+  border-color: #2563eb;
+}
+
+/* Botão */
+button{
+  width: 100%;
+  padding: 12px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: #2563eb;
+  color: white;
+
+  font-size: 16px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+/* Hover */
+button:hover{
+  background: #1d4ed8;
+}
